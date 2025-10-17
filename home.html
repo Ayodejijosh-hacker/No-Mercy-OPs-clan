@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>No Mercy OPs — CODM Clan</title>
+   <link rel="icon" type="image/png" href="logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/line-awesome/1.3.0/line-awesome/css/line-awesome.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link
+  rel="stylesheet"
+  href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css"
+/>
+
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="logo">
+        <div class="mark">NMX</div>
+        <div class="brand">
+          <div class="name">No Mercy Ops</div>
+          <div class="sub">CODM Clan</div>
+        </div>
+      </div>
+
+      <nav class="main-nav">
+        <a href="#home" class="active">Home</a>
+        <a href="#about">About</a>
+        <a href="#roster">Roster</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#news">News</a>
+        <a href="#join">Join</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <!-- HERO / HOME -->
+    <section id="home" class="hero">
+      <div class="hero-left">
+        <h1>No Mercy Ops - CODM Clan</h1>
+        <p class="muted">
+          Join the fight. Squad up, climb ranks, and dominate battlegrounds together. Weekly scrims, training sessions and tournaments.
+        </p>
+
+        <div class="cta">
+          <a class="btn primary" href="#join">Join Now</a>
+        </div>
+
+       
+       <!-- 🕹️ Next Scrim Section -->
+<section class="scrim-section">
+  <h2 class="scrim-title">🕹️ Next Scrim</h2>
+  <p id="nextScrim" class="scrim-text">Loading next scrim info...</p>
+</section>
+        </div>
+      </div>
+
+    <aside class="hero-card">
+  <h3>Clan Snapshot</h3>
+  <div class="snapshot">
+    <div>
+      <div class="label">Wins</div>
+      <div class="big" id="winsCount">0</div>
+    </div>
+    <div>
+      <div class="label">Tournaments</div>
+      <div class="big" id="tournamentsCount">0</div>
+    </div>
+  </div>
+
+</aside>
+    </section>
+
+    <!-- ABOUT (placeholder for next steps) -->
+    <section id="about" class="section card">
+      <h2>About No Mercy Ops</h2>
+      <p class="muted">No Mercy Ops started in late 2022 as a group of friends who loved ranked grind and competitive play. We value teamwork, respect, and consistent improvement.</p>
+    </section>
+
+    <!-- Placeholder areas (we'll implement these step-by-step) -->
+  
+  <!-- ======= Leaderboard Section ======= -->
+<!-- ======= No Mercy Ops Leaderboard Section ======= -->
+<section id="leaderboard-section" class="section">
+  <h1 class="section-title">No Mercy Ops Leaderboard 🏆</h1>
+  <p class="section-subtitle">Track the top players dominating the clan</p>
+
+  <!-- Admin login button -->
+  <button id="adminLogin" class="admin-login-btn">Login as Admin</button>
+  
+  <div id="leaderboardContainer" style="margin-top: 20px; display: none;">
+  <ul id="leaderboardList"></ul>
+</div>
+
+  <!-- Leaderboard display -->
+  <div id="leaderboard" class="leaderboard-container"></div>
+</section>
+
+   
+
+   
+  <section id="news" class="section card">
+  <h2 class="rules-header">
+    Clan Rules 
+    
+  </h2>
+  <div class="rules-content">
+    <h3>⚔️ No Mercy Ops Clan Rules</h3>
+    <p>No mercy. No love. Just war</p>
+    <p><strong>📅 Training Schedule</strong><br>
+      Wednesday – 10 PM → All Guns Lobby<br>
+      Friday – 10 PM → Shotgun & Sniper Only<br>
+      Saturday – 10 PM → Full Scrim Practice
+    </p>
+    <p><strong>1️⃣ Warning System</strong><br>
+      Miss once = friendly warning.<br>
+      Miss twice = benched for next match/scrim.
+    </p>
+    <p><strong>2️⃣ Reward System</strong><br>
+      Active members only for CP giveaways, MVP shoutouts, etc.
+    </p>
+    <p><strong>3️⃣ Clan Roles</strong><br>
+      Active = promotion chance<br>
+      Inactive = no rank up
+    </p>
+    <p><strong>4️⃣ Strike System</strong><br>
+      3 strikes = removal from clan.<br>
+      Strikes reset monthly.
+    </p>
+  </div>
+</section>
+
+    <section id="join" class="section card">
+      <h2>Join No Mercy OPs</h2>
+      <form id="join-form" class="join-form">
+        <input name="name" placeholder="Your name" required>
+        <input name="ign" placeholder="In-Game Name (IGN)" required>
+        <select name="rank" required>
+          <option value="" hidden>Select rank</option>
+          <option>Noob</option><option>Master</option><option>Grand Master</option><option>Legendary</option>
+        </select>
+        <select name="role" required>
+          <option value="" hidden>Preferred role</option>
+          <option>Rusher</option><option>Sniper</option><option>Support</option><option>Strategist</option>
+        </select>
+        <input name="whatsapp" placeholder="WhatsApp Number" required>
+        <textarea name="message" placeholder="Why do you want to join?"></textarea>
+        <div class="form-row">
+          <button class="btn primary" type="submit">Submit Application</button>
+          <div class="muted">We'll contact via WhatsApp.</div>
+        </div>
+      </form>
+    </section>
+
+    <section id="contact" class="section card">
+      <h2>Contact & Socials</h2>
+      <p class="socials">Follow us on: 
+  <a href="https://www.tiktok.com/@yourusername" target="_blank">
+    <i class="fa-brands fa-tiktok fa-2x"></i>
+  </a>
+</p>
+
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© No Mercy Ops — CODM Clan • Built with ❤</div>
+  </footer>
+
+  <script type="module"src="script.js"></script>
+</body>
+</html>

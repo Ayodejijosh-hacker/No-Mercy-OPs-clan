@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>No Mercy Ops — CODM CLAN</title>
+  <link rel="icon" type="image/png" href="logo.jpg">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;700&family=Montserrat:wght@300;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #000;
+      color: #00ff7a;
+      font-family: 'Montserrat', sans-serif;
+      flex-direction: column;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .typewriter {
+      max-width: 700px;
+      font-size: 1.2rem;
+      line-height: 1.6;
+      white-space: pre-wrap;
+      border-right: 2px solid #00ff7a;
+      overflow: hidden;
+      min-height: 200px;
+      font-weight: 500;
+    }
+
+    button {
+      margin-top: 40px;
+      padding: 12px 26px;
+      background: #00ff7a;
+      color: #04110a;
+      font-weight: 700;
+      border: none;
+      border-radius: 8px;
+      font-family: 'Orbitron', sans-serif;
+      font-size: 1rem;
+      opacity: 0;
+      transition: opacity 1s ease, transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    button.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    button:hover {
+      background: #0aff98;
+      transform: scale(1.05);
+    }
+
+    @keyframes fadeOut {
+      from { opacity: 1; }
+      to { opacity: 0; }
+    }
+
+    .fade-out {
+      animation: fadeOut 1s forwards;
+    }
+  </style>
+</head>
+<body>
+  <div class="typewriter" id="introText"></div>
+  <button id="continueBtn">Continue</button>
+
+  <script>
+    const text = `Recruiting for BR Clan 🔥
+Looking for active Battle Royale players — especially those skilled with shotguns.
+If you’re lonely or don’t have a squad, this is the perfect clan for you! We’re all about teamwork, fun, and becoming stronger together.
+💬 Interested?
+Kindly join now to become a member 🔥🔥`;
+
+    const introText = document.getElementById("introText");
+    const continueBtn = document.getElementById("continueBtn");
+    let index = 0;
+
+    function typeEffect() {
+      if (index < text.length) {
+        introText.textContent += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 35);
+      } else {
+        // Remove blinking cursor and show button
+        introText.style.borderRight = "none";
+        setTimeout(() => {
+          continueBtn.classList.add("show");
+        }, 500);
+      }
+    }
+
+    typeEffect();
+
+    continueBtn.addEventListener("click", () => {
+      document.body.classList.add("fade-out");
+      setTimeout(() => {
+        window.location.href = "home.html";
+      }, 1000);
+    });
+  </script>
+</body>
+</html>
